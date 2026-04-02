@@ -1,1 +1,0 @@
-console.log("This is an example of a JavaScript file");

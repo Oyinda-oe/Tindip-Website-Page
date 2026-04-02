@@ -1,0 +1,211 @@
+
+/* ===== GENERAL STYLES ===== */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f8ff; /* light blue background */
+    color: #333;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+    position: sticky;
+    top: 0;
+    background: #0a2a66;
+    padding: 15px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+nav .logo {
+    color: white;
+    font-size: 24px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    position: relative;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: red;
+    left: 0;
+    bottom: -5px;
+    transition: width 0.3s;
+}
+
+nav ul li a:hover {
+    color: red;
+}
+
+nav ul li a:hover::after,
+nav ul li a.active::after {
+    width: 100%;
+}
+
+nav ul li a.active {
+    color: red;
+}nav .logo img {
+    height: 80px; 
+    width: auto;  
+    vertical-align: middle;
+}
+nav .logo {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+}
+
+
+
+/* ===== HERO SECTION ===== */
+.hero {
+    background: linear-gradient(rgba(10,42,102,0.7), rgba(10,42,102,0.7)),
+                url(image234.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: left;
+    padding: 140px 80px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 56px;
+    margin: 0 0 20px 0;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+.hero .btn {
+    display: inline-block;
+    background: #f4b400;
+    color: black;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero .btn:hover {
+    background: #d89c00;
+}
+
+/* ===== ABOUT PREVIEW ===== */
+.home-about {
+    padding: 60px 80px;
+    text-align: left;
+}
+
+.home-about h2 {
+    color: #0a2a66;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.home-about p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 800px;
+}
+
+/* ===== FEATURES SECTION ===== */
+.features {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 60px 80px;
+    flex-wrap: nowrap;
+}
+
+.features .card {
+    background: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.features .card:hover {
+    transform: translateY(-10px);
+}
+
+.features .card h3 {
+    color: #0a2a66;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+}
+
+.features .card p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+    .hero {
+        padding: 120px 40px;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .features {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        padding: 15px 30px;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 100px 20px;
+    }
+
+    .home-about, .features {
+        padding: 40px 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+}
